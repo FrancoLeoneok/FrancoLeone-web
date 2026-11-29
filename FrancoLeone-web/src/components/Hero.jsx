@@ -35,7 +35,7 @@ function Hero({ language = 'es' }) {
           className="m-0 text-[clamp(2.5rem,7vw,5rem)] font-semibold leading-[1.05] tracking-[-0.065em] text-[#f3f0e8]"
           id="hero-title"
         >
-          Franco López Leone
+          Franco Lopez Leone
         </h1>
         <p className="mt-5 max-w-[570px] text-sm leading-7 text-[#b8b2a8] sm:text-base">
           {text.description}

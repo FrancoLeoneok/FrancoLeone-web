@@ -17,7 +17,7 @@ function Footer({ language = 'es' }) {
     <footer className="px-5 pb-5 pt-4 sm:px-10 sm:pb-7">
       <div className="mx-auto flex w-full max-w-[980px] items-center justify-between gap-4 border-t border-[#302d28] pt-5 text-left">
         <p className="text-xs text-[#b8b2a8]">
-          © {year} Franco López Leone
+          © {year} Franco Lopez Leone
         </p>
         <a
           className="inline-flex items-center gap-2 text-xs text-[#d0cbc1] no-underline transition-colors hover:text-[#d6b66f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-300 motion-reduce:transition-none"
