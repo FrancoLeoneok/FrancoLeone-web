@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import About from './components/About.jsx'
+import Contact from './components/Contact.jsx'
 import Education from './components/Education.jsx'
 import Experience from './components/Experience.jsx'
 import Footer from './components/Footer.jsx'
@@ -21,6 +22,7 @@ function App() {
         <Stack language={language} />
         <Projects language={language} />
         <About language={language} />
+        <Contact language={language} />
       </main>
       <Footer language={language} />
     </>
