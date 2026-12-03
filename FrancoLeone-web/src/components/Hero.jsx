@@ -1,17 +1,17 @@
 const content = {
   es: {
-    eyebrow: 'Desarrollo web · Diseño · Tecnología',
+    eyebrow: 'Desarrollo de software · Datos · Inteligencia artificial',
     description:
-      'Desarrollo soluciones web cuidando tanto la experiencia como cada detalle técnico.',
+      'Estudiante avanzado de Desarrollo de Software, con experiencia en soporte técnico, SQL, Python y automatización.',
     projectLink: 'Ver proyectos',
     aboutLink: 'Sobre mí',
     contactLink: 'Hablemos',
     invitation: 'Conocé mi trabajo o escribime para charlar.',
   },
   en: {
-    eyebrow: 'Web development · Design · Technology',
+    eyebrow: 'Software development · Data · Artificial intelligence',
     description:
-      'I build web solutions with care for both the experience and every technical detail.',
+      'Advanced Software Development student with experience in technical support, SQL, Python, and automation.',
     projectLink: 'View projects',
     aboutLink: 'About me',
     contactLink: "Let's talk",

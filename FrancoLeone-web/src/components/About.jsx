@@ -1,11 +1,15 @@
 const content = {
   es: {
     eyebrow: 'Sobre mí',
-    title: 'Un poco sobre mí',
+    title: 'Perfil profesional',
+    description:
+      'Soy estudiante avanzado de la Tecnicatura Superior en Desarrollo de Software. Tengo experiencia práctica en soporte técnico, diagnóstico de incidencias, documentación de procesos y atención a usuarios. Me interesan la consultoría técnica, la resolución de problemas complejos y la optimización de servicios e integraciones. Me caracterizan el pensamiento analítico, la atención al detalle, la comunicación efectiva y la adaptación al trabajo en equipo remoto.',
   },
   en: {
     eyebrow: 'About me',
-    title: 'A little about me',
+    title: 'Professional profile',
+    description:
+      'I am an advanced student in a Higher Technical Degree in Software Development. I have hands-on experience in technical support, incident diagnosis, process documentation, and user assistance. I am interested in technical consulting, solving complex problems, and improving services and integrations. I bring analytical thinking, attention to detail, effective communication, and adaptability to remote teamwork.',
   },
 }
 
@@ -36,6 +40,9 @@ function About({ language = 'es' }) {
             {text.title}
           </h2>
         </div>
+        <p className="mt-6 max-w-[700px] text-sm leading-7 text-[#b8b2a8] sm:ml-[calc(12rem+2.5rem)] sm:text-base">
+          {text.description}
+        </p>
       </div>
     </section>
   )
