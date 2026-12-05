@@ -68,7 +68,7 @@ function Navbar({ language = 'es', onLanguageChange = () => {} }) {
       className="sticky top-0 z-10 w-full border-b border-[#302d28] bg-[#101010]/95 backdrop-blur-[14px]"
       id="top"
     >
-      <div className="mx-auto flex min-h-[76px] w-full items-center justify-between gap-6 px-7 text-[#f3f0e8] max-[860px]:min-h-[68px] max-[860px]:px-5">
+      <div className="relative mx-auto flex min-h-[76px] w-full items-center justify-between gap-6 px-7 text-[#f3f0e8] max-[860px]:min-h-[68px] max-[860px]:px-5">
         <a
           className="inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap text-[15px] font-semibold tracking-[-0.035em] text-inherit no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-300"
           href="#top"
@@ -101,7 +101,7 @@ function Navbar({ language = 'es', onLanguageChange = () => {} }) {
           id="navbar-actions"
         >
           <nav
-            className="flex items-center gap-[clamp(14px,2vw,28px)] max-[860px]:w-full max-[860px]:items-start max-[860px]:flex-col max-[860px]:gap-[18px]"
+            className="absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center justify-center gap-[clamp(14px,2vw,28px)] max-[860px]:static max-[860px]:w-full max-[860px]:translate-x-0 max-[860px]:translate-y-0 max-[860px]:items-start max-[860px]:flex-col max-[860px]:gap-[18px]"
             aria-label="Navegación principal"
           >
             {navigation[activeLanguage].map(({ label, href }) => (
