@@ -96,16 +96,16 @@ function Stack({ language = 'es' }) {
 
   return (
     <section
-      className="scroll-mt-24 border-t border-[#302d28] bg-[#0d1015] px-5 py-14 sm:px-10 sm:py-16"
+      className="scroll-mt-24 border-t border-[#302d28] bg-[#101010] px-5 py-14 sm:px-10 sm:py-16"
       id="stack"
       aria-labelledby="stack-title"
     >
       <div className="mx-auto w-full max-w-[980px] text-left">
-        <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#8994a3] sm:text-xs">
+        <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#d6b66f] sm:text-xs">
           {text.eyebrow}
         </p>
         <h2
-          className="m-0 text-3xl font-semibold tracking-[-0.05em] text-[#f3f4f6] sm:text-4xl"
+          className="m-0 text-3xl font-semibold tracking-[-0.05em] text-[#f3f0e8] sm:text-4xl"
           id="stack-title"
         >
           {text.title}
@@ -113,16 +113,16 @@ function Stack({ language = 'es' }) {
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           {text.groups.map((group) => (
             <article
-              className="rounded-sm border border-[#292d33] bg-[#111316] p-5"
+              className="rounded-sm border border-[#302d28] bg-[#151515] p-5"
               key={group.title}
             >
-              <span className="mb-4 block size-5 text-[#8994a3] [&>svg]:size-full [&>svg]:stroke-current [&>svg]:stroke-[1.6] [&>svg]:stroke-linecap-round [&>svg]:stroke-linejoin-round">
+              <span className="mb-4 block size-5 text-[#d6b66f] [&>svg]:size-full [&>svg]:stroke-current [&>svg]:stroke-[1.6] [&>svg]:stroke-linecap-round [&>svg]:stroke-linejoin-round">
                 {group.icon}
               </span>
-              <h3 className="m-0 text-base font-semibold leading-6 text-[#f3f4f6]">
+              <h3 className="m-0 text-base font-semibold leading-6 text-[#f3f0e8]">
                 {group.title}
               </h3>
-              <ul className="mt-4 flex flex-wrap gap-x-3 gap-y-2 font-mono text-xs leading-5 text-[#aeb8c5]">
+              <ul className="mt-4 flex flex-wrap gap-x-3 gap-y-2 font-mono text-xs leading-5 text-[#e2d4b3]">
                 {group.items.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
