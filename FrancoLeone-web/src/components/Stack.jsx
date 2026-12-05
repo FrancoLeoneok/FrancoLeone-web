@@ -5,27 +5,42 @@ const content = {
     groups: [
       {
         title: 'Consultoría técnica y datos',
-        description:
-          'Configuración de software, diagnóstico y resolución de problemas, consultas SQL y validación de estructuras de datos.',
         items: ['SQL', 'MySQL', 'SQL Server', 'CSV', 'XML', 'JSON'],
+        icon: (
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <ellipse cx="12" cy="5" rx="8" ry="3" />
+            <path d="M4 5v7c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 12v7c0 1.66 3.58 3 8 3s8-1.34 8-3v-7" />
+          </svg>
+        ),
       },
       {
         title: 'Desarrollo y herramientas SaaS',
-        description:
-          'Desarrollo web y colaboración con herramientas de control de versiones y gestión de proyectos.',
-        items: ['Python', 'JavaScript', 'React', 'HTML5', 'CSS3', 'Git', 'GitHub', 'Jira', 'Trello'],
+        items: [
+          'Python',
+          'JavaScript',
+          'React',
+          'HTML5',
+          'CSS3',
+          'Git',
+          'GitHub',
+          'Jira',
+          'Trello',
+        ],
+        icon: (
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14" />
+          </svg>
+        ),
       },
       {
         title: 'Automatización e inteligencia artificial',
-        description:
-          'Optimización de procesos, flujos de trabajo digitales, IA generativa y agentes de IA aplicados a la productividad.',
-        items: ['Automatización', 'IA generativa', 'Agentes de IA', 'AWS'],
-      },
-      {
-        title: 'Metodologías y colaboración',
-        description:
-          'Documentación precisa, comunicación efectiva, gestión del tiempo y trabajo en equipo remoto.',
-        items: ['Scrum', 'Kanban', 'Trabajo remoto', 'Español', 'Inglés técnico'],
+        items: ['Automatización', 'IA generativa', 'Agentes de IA', 'AWS', 'Kiro'],
+        icon: (
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-2-5.8L4 11l6-2.2L12 3Z" />
+            <path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z" />
+          </svg>
+        ),
       },
     ],
   },
@@ -35,27 +50,42 @@ const content = {
     groups: [
       {
         title: 'Technical consulting and data',
-        description:
-          'Software configuration, troubleshooting, SQL queries, and data structure validation.',
         items: ['SQL', 'MySQL', 'SQL Server', 'CSV', 'XML', 'JSON'],
+        icon: (
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <ellipse cx="12" cy="5" rx="8" ry="3" />
+            <path d="M4 5v7c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 12v7c0 1.66 3.58 3 8 3s8-1.34 8-3v-7" />
+          </svg>
+        ),
       },
       {
         title: 'Development and SaaS tools',
-        description:
-          'Web development and collaboration using version control and project management tools.',
-        items: ['Python', 'JavaScript', 'React', 'HTML5', 'CSS3', 'Git', 'GitHub', 'Jira', 'Trello'],
+        items: [
+          'Python',
+          'JavaScript',
+          'React',
+          'HTML5',
+          'CSS3',
+          'Git',
+          'GitHub',
+          'Jira',
+          'Trello',
+        ],
+        icon: (
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14" />
+          </svg>
+        ),
       },
       {
         title: 'Automation and artificial intelligence',
-        description:
-          'Process improvement, digital workflows, generative AI, and AI agents for productivity.',
-        items: ['Automation', 'Generative AI', 'AI agents', 'AWS'],
-      },
-      {
-        title: 'Methods and collaboration',
-        description:
-          'Clear documentation, effective communication, time management, and remote teamwork.',
-        items: ['Scrum', 'Kanban', 'Remote work', 'Spanish', 'Technical English'],
+        items: ['Automation', 'Generative AI', 'AI agents', 'AWS', 'Kiro'],
+        icon: (
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-2-5.8L4 11l6-2.2L12 3Z" />
+            <path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z" />
+          </svg>
+        ),
       },
     ],
   },
@@ -66,40 +96,35 @@ function Stack({ language = 'es' }) {
 
   return (
     <section
-      className="scroll-mt-24 border-t border-[#302d28] px-5 py-14 sm:px-10 sm:py-16"
+      className="scroll-mt-24 border-t border-[#302d28] bg-[#0d1015] px-5 py-14 sm:px-10 sm:py-16"
       id="stack"
       aria-labelledby="stack-title"
     >
       <div className="mx-auto w-full max-w-[980px] text-left">
-        <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#d6b66f] sm:text-xs">
+        <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#8994a3] sm:text-xs">
           {text.eyebrow}
         </p>
         <h2
-          className="m-0 text-2xl font-medium tracking-[-0.035em] text-[#f3f0e8] sm:text-[28px]"
+          className="m-0 text-3xl font-semibold tracking-[-0.05em] text-[#f3f4f6] sm:text-4xl"
           id="stack-title"
         >
           {text.title}
         </h2>
-        <div className="mt-8 grid gap-4 sm:grid-cols-2">
+        <div className="mt-8 grid gap-4 md:grid-cols-3">
           {text.groups.map((group) => (
             <article
-              className="rounded-xl border border-[#302d28] bg-[#151515] p-5"
+              className="rounded-sm border border-[#292d33] bg-[#111316] p-5"
               key={group.title}
             >
-              <h3 className="m-0 text-base font-semibold text-[#f3f0e8]">
+              <span className="mb-4 block size-5 text-[#8994a3] [&>svg]:size-full [&>svg]:stroke-current [&>svg]:stroke-[1.6] [&>svg]:stroke-linecap-round [&>svg]:stroke-linejoin-round">
+                {group.icon}
+              </span>
+              <h3 className="m-0 text-base font-semibold leading-6 text-[#f3f4f6]">
                 {group.title}
               </h3>
-              <p className="mt-3 text-sm leading-6 text-[#b8b2a8]">
-                {group.description}
-              </p>
-              <ul className="mt-4 flex flex-wrap gap-2">
+              <ul className="mt-4 flex flex-wrap gap-x-3 gap-y-2 font-mono text-xs leading-5 text-[#aeb8c5]">
                 {group.items.map((item) => (
-                  <li
-                    className="rounded-full border border-[#50452f] bg-[#211e18] px-3 py-1 text-xs text-[#e2d4b3]"
-                    key={item}
-                  >
-                    {item}
-                  </li>
+                  <li key={item}>{item}</li>
                 ))}
               </ul>
             </article>
