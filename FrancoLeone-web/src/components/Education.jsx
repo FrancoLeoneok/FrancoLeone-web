@@ -7,7 +7,7 @@ const content = {
     studies: [
       {
         title: 'Tecnicatura Superior en Desarrollo de Software',
-        detail: '2.º año en curso · Instituto Tecnológico Río Cuarto',
+        detail: '3.º año en curso · Instituto Tecnológico Río Cuarto',
         period: '2025 – Actualidad',
       },
       {
