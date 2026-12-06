@@ -11,11 +11,6 @@ const content = {
         period: '2025 – Actualidad',
       },
       {
-        title: 'Profesorado de Educación Física',
-        detail: 'Cursado',
-        period: '2021 – 2023',
-      },
-      {
         title: 'Licenciatura en Computación',
         detail: 'Estudios incompletos · Universidad Nacional de Río Cuarto',
         period: '2018 – 2019',
@@ -37,11 +32,6 @@ const content = {
         title: 'Higher Technical Degree in Software Development',
         detail: 'Second year in progress · Instituto Tecnológico Río Cuarto',
         period: '2025 – Present',
-      },
-      {
-        title: 'Physical Education Teacher Training',
-        detail: 'Coursework',
-        period: '2021 – 2023',
       },
       {
         title: 'Bachelor’s Degree in Computer Science',
