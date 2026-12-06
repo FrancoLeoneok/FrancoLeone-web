@@ -23,15 +23,6 @@ const content = {
           'Soporte técnico, verificación de compatibilidad e integración de componentes informáticos.',
         ],
       },
-      {
-        position: 'Coordinación y Logística',
-        organization: 'Escuela de Ciclismo Corcho Bike',
-        period: '2019 – 2025',
-        location: 'Río Cuarto',
-        details: [
-          'Coordinación operativa de grupos, resolución proactiva de inconvenientes y comunicación continua con usuarios.',
-        ],
-      },
     ],
   },
   en: {
@@ -56,15 +47,6 @@ const content = {
         details: [
           'Installed, configured, and validated operating systems, business software, and drivers.',
           'Provided technical support and checked compatibility and integration of computer components.',
-        ],
-      },
-      {
-        position: 'Coordination and Logistics',
-        organization: 'Corcho Bike Cycling School',
-        period: '2019 – 2025',
-        location: 'Río Cuarto',
-        details: [
-          'Coordinated groups, proactively resolved issues, and maintained ongoing communication with participants.',
         ],
       },
     ],
