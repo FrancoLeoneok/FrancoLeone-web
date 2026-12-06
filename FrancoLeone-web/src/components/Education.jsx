@@ -3,7 +3,7 @@ const content = {
     eyebrow: 'Formación',
     title: 'Educación e idiomas',
     educationHeading: 'Educación',
-    languagesHeading: 'Idiomas y modalidad de trabajo',
+    languagesHeading: 'Idiomas',
     studies: [
       {
         title: 'Tecnicatura Superior en Desarrollo de Software',
@@ -25,14 +25,13 @@ const content = {
       ['Español', 'Nativo'],
       ['Inglés', 'Lectura fluida y comunicación técnica oral y escrita'],
       ['Portugués', 'Lectura técnica básica'],
-      ['Trabajo remoto', 'Buena predisposición para equipos remotos'],
     ],
   },
   en: {
     eyebrow: 'Education',
     title: 'Education and languages',
     educationHeading: 'Education',
-    languagesHeading: 'Languages and work style',
+    languagesHeading: 'Languages',
     studies: [
       {
         title: 'Higher Technical Degree in Software Development',
@@ -54,7 +53,6 @@ const content = {
       ['Spanish', 'Native'],
       ['English', 'Fluent technical reading and written and verbal technical communication'],
       ['Portuguese', 'Basic technical reading'],
-      ['Remote work', 'Well suited to working with remote teams'],
     ],
   },
 }
