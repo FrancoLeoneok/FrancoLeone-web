@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import About from './components/About.jsx'
 import Contact from './components/Contact.jsx'
 import Education from './components/Education.jsx'
@@ -11,6 +11,10 @@ import Stack from './components/Stack.jsx'
 
 function App() {
   const [language, setLanguage] = useState('es')
+
+  useEffect(() => {
+    document.documentElement.lang = language
+  }, [language])
 
   return (
     <>

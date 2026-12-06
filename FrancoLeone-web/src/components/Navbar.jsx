@@ -15,6 +15,25 @@ const navigation = {
   ],
 }
 
+const accessibilityLabels = {
+  es: {
+    home: 'FrancoLeone - ir al inicio',
+    openMenu: 'Abrir menú',
+    closeMenu: 'Cerrar menú',
+    navigation: 'Navegación principal',
+    socials: 'Redes sociales',
+    languages: 'Seleccionar idioma',
+  },
+  en: {
+    home: 'FrancoLeone - go to homepage',
+    openMenu: 'Open menu',
+    closeMenu: 'Close menu',
+    navigation: 'Main navigation',
+    socials: 'Social media',
+    languages: 'Select language',
+  },
+}
+
 const socialLinks = [
   {
     label: 'GitHub',
@@ -57,6 +76,7 @@ const socialLinks = [
 function Navbar({ language = 'es', onLanguageChange = () => {} }) {
   const [menuOpen, setMenuOpen] = useState(false)
   const activeLanguage = language === 'en' ? 'en' : 'es'
+  const labels = accessibilityLabels[activeLanguage]
 
   const selectLanguage = (nextLanguage) => {
     onLanguageChange(nextLanguage)
@@ -72,7 +92,7 @@ function Navbar({ language = 'es', onLanguageChange = () => {} }) {
         <a
           className="inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap text-[15px] font-semibold tracking-[-0.035em] text-inherit no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-300"
           href="#top"
-          aria-label="FrancoLeone - ir al inicio"
+          aria-label={labels.home}
           onClick={() => setMenuOpen(false)}
         >
           <img
@@ -86,7 +106,7 @@ function Navbar({ language = 'es', onLanguageChange = () => {} }) {
         <button
           className="hidden size-[38px] shrink-0 cursor-pointer flex-col justify-center gap-[5px] rounded-lg border border-[#3b3832] bg-transparent p-[9px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-300 max-[860px]:flex"
           type="button"
-          aria-label={menuOpen ? 'Cerrar menú' : 'Abrir menú'}
+          aria-label={menuOpen ? labels.closeMenu : labels.openMenu}
           aria-expanded={menuOpen}
           aria-controls="navbar-actions"
           onClick={() => setMenuOpen((isOpen) => !isOpen)}
@@ -102,7 +122,7 @@ function Navbar({ language = 'es', onLanguageChange = () => {} }) {
         >
           <nav
             className="absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center justify-center gap-[clamp(14px,2vw,28px)] max-[860px]:static max-[860px]:w-full max-[860px]:translate-x-0 max-[860px]:translate-y-0 max-[860px]:items-start max-[860px]:flex-col max-[860px]:gap-[18px]"
-            aria-label="Navegación principal"
+            aria-label={labels.navigation}
           >
             {navigation[activeLanguage].map(({ label, href }) => (
             <a
@@ -116,7 +136,7 @@ function Navbar({ language = 'es', onLanguageChange = () => {} }) {
           ))}
           </nav>
 
-          <div className="flex items-center gap-[14px]" aria-label="Redes sociales">
+          <div className="flex items-center gap-[14px]" aria-label={labels.socials}>
           {socialLinks.map(({ label, href, icon }) => (
             <a
               className="size-[19px] text-[#c5c0b6] transition-[color,transform] hover:-translate-y-px hover:text-[#d6b66f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-300 motion-reduce:transition-none"
@@ -133,7 +153,7 @@ function Navbar({ language = 'es', onLanguageChange = () => {} }) {
 
           <div
             className="flex items-center gap-[7px] border-l border-[#3b3832] pl-[18px] max-[860px]:border-l-0 max-[860px]:border-t max-[860px]:border-[#3b3832] max-[860px]:pl-0 max-[860px]:pt-4"
-            aria-label="Seleccionar idioma"
+            aria-label={labels.languages}
           >
             {['es', 'en'].map((option) => (
               <button

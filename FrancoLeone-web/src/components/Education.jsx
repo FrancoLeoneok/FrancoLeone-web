@@ -30,7 +30,7 @@ const content = {
     studies: [
       {
         title: 'Higher Technical Degree in Software Development',
-        detail: 'Second year in progress · Instituto Tecnológico Río Cuarto',
+        detail: 'Third year in progress · Instituto Tecnológico Río Cuarto',
         period: '2025 – Present',
       },
       {
